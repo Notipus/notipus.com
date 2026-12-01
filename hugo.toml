@@ -2,7 +2,7 @@
 # https://notipus.com
 
 baseURL = "https://notipus.com/"
-languageCode = "en-US"
+locale = "en-US"
 title = "Notipus - Payment Alerts for Slack, Telegram & Teams"
 
 # SEO-friendly URL settings
